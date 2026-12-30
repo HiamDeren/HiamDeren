@@ -10,6 +10,10 @@
 
 <div align="center">
 
+💼 I’m currently working as a **full-stack app developer**
+
+🌱 I’m on a learning journey into **DevOps**
+
 🤖 I decide what to build and merge it, **Claude Code writes most of the code**
 
 🔭 I build **web apps and trading tools**
