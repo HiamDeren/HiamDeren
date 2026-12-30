@@ -1,10 +1,10 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=HiamDeren.HiamDeren" alt="visitors" />
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;I'm+Deren!;I+vibe+code+🤖" alt="Hi there! I'm Deren! I vibe code" />
+  <img src="assets/typing.svg" alt="Hi there! I'm Deren! I vibe code" />
 </h1>
 
-<h3 align="center">A vibe coder from Vietnam 🇻🇳</h3>
+<h3 align="center">A vibe coder from Vietnam</h3>
 
 <br/>
 
