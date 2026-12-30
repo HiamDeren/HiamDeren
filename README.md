@@ -18,7 +18,7 @@
 
 🔭 I build **web apps and trading tools**
 
-💬 Ask me about **Claude Code, Next.js, Supabase... or anything [here](https://github.com/HiamDeren/HiamDeren/issues)**
+💬 Ask me about **Claude Code, Next.js, Supabase... or anything on [Discord](https://discord.com/users/1026327191883108383)**
 
 ⚡ In trading as in coding: **keep it systematic, manage your risk, and let the edge play out**
 
